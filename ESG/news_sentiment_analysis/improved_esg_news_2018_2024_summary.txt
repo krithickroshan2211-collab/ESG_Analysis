@@ -1,0 +1,31 @@
+Improved ESG News Collection Summary
+=============================================
+
+Total articles: 419
+Date range: 2018-04-05 07:00:00 to 2024-12-24 08:00:00
+Companies covered: 12
+Average ESG relevance: 4.57
+Average company relevance: 9.85
+Average combined score: 7.21
+
+Quality Distribution:
+  High quality (combined score ≥5.0): 414
+  Medium quality (3.0-4.9): 3
+  Lower quality (2.0-2.9): 2
+
+ESG Categories:
+  Environmental: 410
+  Social: 5
+  Governance: 4
+
+Top companies by article count:
+  Shell plc: 185 articles (avg quality: 7.11)
+  BP plc: 89 articles (avg quality: 7.24)
+  Centrica plc: 55 articles (avg quality: 7.62)
+  SSE plc: 40 articles (avg quality: 7.50)
+  National Grid plc: 32 articles (avg quality: 6.91)
+  Tullow Oil plc: 5 articles (avg quality: 5.82)
+  ITM Power plc: 3 articles (avg quality: 9.24)
+  AFC Energy plc: 3 articles (avg quality: 4.62)
+  Severn Trent plc: 2 articles (avg quality: 6.40)
+  Pennon Group plc: 2 articles (avg quality: 8.11)

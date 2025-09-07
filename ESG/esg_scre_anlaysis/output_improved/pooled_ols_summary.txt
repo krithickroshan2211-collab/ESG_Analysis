@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            Return_wins   R-squared:                       0.285
+Model:                            OLS   Adj. R-squared:                  0.247
+Method:                 Least Squares   F-statistic:                     2.083
+Date:                Mon, 11 Aug 2025   Prob (F-statistic):              0.113
+Time:                        23:02:56   Log-Likelihood:                -60.410
+No. Observations:                  60   AIC:                             128.8
+Df Residuals:                      56   BIC:                             137.2
+Df Model:                           3                                         
+Covariance Type:                  HC1                                         
+===================================================================================
+                      coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const              -1.7203      0.726     -2.370      0.018      -3.143      -0.298
+ESG_wins           -0.1025      0.052     -1.963      0.050      -0.205      -0.000
+Volatility_wins     1.8965      0.971      1.953      0.051      -0.007       3.800
+Size_wins           0.2563      0.105      2.450      0.014       0.051       0.461
+==============================================================================
+Omnibus:                       33.947   Durbin-Watson:                   1.545
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              100.232
+Skew:                           1.610   Prob(JB):                     1.72e-22
+Kurtosis:                       8.452   Cond. No.                         68.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
